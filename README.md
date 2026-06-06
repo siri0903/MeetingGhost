@@ -1,0 +1,2 @@
+# MeetingGhost
+AI MEETING Summary 
